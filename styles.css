@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI, Roboto, "Helvetica Neue", Arial; margin:0; background: linear-gradient(180deg,#fffaf0,#f0f9ff); color:#07203c; padding:24px;}
+header{max-width:900px;margin:0 auto 20px;text-align:center}
+h1{font-size:28px;margin:6px 0}
+.subtitle{color:#2b5d73;margin:0}
+main{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:white;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,22,34,0.08)}
+.card.small{max-width:600px}
+.habits label{display:block;padding:8px 6px;border-radius:8px;margin:6px 0;background:linear-gradient(180deg,#fbfbff,#f7fcff);cursor:pointer}
+.habits input{margin-right:10px;transform:scale(1.2)}
+.progress-wrap{margin-top:12px;background:#eef6fb;border-radius:10px;padding:6px}
+.progress-bar{height:36px;border-radius:8px;background:linear-gradient(90deg,#e6f7ff,#dff3ff);position:relative;overflow:hidden}
+.progress-bar::after{content:'';position:absolute;left:0;top:0;height:100%;width:0%;background:linear-gradient(90deg,#ffd37a,#ffd37a33);z-index:0;transition:width 600ms cubic-bezier(.22,.9,.16,1)}
+#progressText{position:relative;z-index:1;display:block;text-align:center;font-weight:700;padding-top:6px;color:#093348}
+.actions{margin-top:12px;display:flex;gap:10px}
+button{padding:10px 14px;border-radius:10px;border:0;background:#ffb86b;color:#07203c;font-weight:700;cursor:pointer;box-shadow:0 6px 14px rgba(255,184,107,0.14)}
+button.muted{background:transparent;border:1px solid #c8dbe6;color:#274b5f}
+.message{margin-top:12px;font-size:16px}
+.movies{list-style:none;padding-left:0}
+.movies li{margin:6px 0}
+.note{background:#fffbeb;padding:12px;border-radius:8px}
+footer{text-align:center;color:#6a8796;margin-top:18px;font-size:13px}
+canvas#confetti-canvas{position:fixed;left:0;top:0;pointer-events:none;width:100%;height:100%;z-index:9999}

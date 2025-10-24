@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quách Duy Trường — Hạnh phúc nhất vũ trụ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Chúc Quách Duy Trường sướng phát khóc 🤩</h1>
+    <p class="subtitle">Khi ăn uống & tập gym & ngủ trưa cùng Nguyễn Khánh Bằng, xem phim Hàn và uống nước đều đặn.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Ngày hoàn hảo</h2>
+      <p>Tick những thói quen để tích điểm — khi hoàn tất, có mưa pháo giấy & tin nhắn động viên!</p>
+      <div class="habits">
+        <label><input type="checkbox" data-point="20" id="eat"> Ăn uống đầy đủ (bữa sáng/trưa/tối)</label>
+        <label><input type="checkbox" data-point="20" id="gym"> Tập gym cùng Nguyễn Khánh Bằng</label>
+        <label><input type="checkbox" data-point="15" id="nap"> Ngủ trưa đầy đủ</label>
+        <label><input type="checkbox" data-point="20" id="kdrama"> Xem phim Hàn đủ (ít nhất 1 tập)</label>
+        <label><input type="checkbox" data-point="25" id="water"> Uống nước đầy đủ (>=2L)</label>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-bar" id="progressBar"><span id="progressText">0%</span></div>
+      </div>
+
+      <div class="actions">
+        <button id="celebrateBtn">Kiểm tra & Chúc mừng</button>
+        <button id="resetBtn" class="muted">Reset</button>
+      </div>
+
+      <div id="message" class="message"></div>
+    </section>
+
+    <section class="card">
+      <h2>Playlist phim Hàn gợi ý</h2>
+      <p>Những lựa chọn để xem cùng Nguyễn Khánh Bằng — click để mở trailer.</p>
+      <ul class="movies">
+        <li><a href="https://www.youtube.com/results?search_query=la+vie+en+rose+kdrama" target="_blank">Drama 1 — Trailer</a></li>
+        <li><a href="https://www.youtube.com/results?search_query=romance+kdrama+trailer" target="_blank">Romance Pick — Trailer</a></li>
+        <li><a href="https://www.youtube.com/results?search_query=action+kdrama+trailer" target="_blank">Action Pick — Trailer</a></li>
+      </ul>
+    </section>
+
+    <section class="card small">
+      <h2>Lời nhắn cá nhân hóa</h2>
+      <div class="note" id="personalNote">
+        <strong>Bang & Trường:</strong>
+        <p>Hôm nay là ngày để tận hưởng — ăn ngon, tập mạnh, ngủ sâu, cười to và uống nước. Nếu hoàn thành — Trường sẽ nhận được một lời chúc đặc biệt!</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Thiết kế: Website "Sướng phát khóc" • Tặng Quách Duy Trường và Nguyễn Khánh Bằng</p>
+  </footer>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
